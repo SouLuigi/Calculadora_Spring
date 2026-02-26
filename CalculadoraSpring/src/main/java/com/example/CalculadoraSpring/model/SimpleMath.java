@@ -1,4 +1,4 @@
-package com.example.CalculadoraSpring;
+package com.example.CalculadoraSpring.model;
 
 public class SimpleMath {
     public Double sum(Double numberOne, Double numberTwo) {
